@@ -1,31 +1,42 @@
-#  Hi, I'm Cengiz Tansel
-A results-driven Information Systems Specialist hailing from Ankara / Türkiye.
+________________________________________
+Cengiz Tansel Ertokatlı | Software Engineer |Türkiye | Java•Spring Boot | Microservices | Docker •Kubernetes | 
+e-mail:     	   cengizertokatli@gmail.com
+Github-Repo:     https://github.com/cengiztansel.git   |    https://github.com/cengiztansel/quantumshop
+LinkedIn URL :   https://www.linkedin.com/in/tansel-ertokatlı/
+PersoneHomePage: https://cengiztansel.github.io/
+________________________________________
+Professional Summary
+Results-driven Software and Information Systems Engineer with 10+ years of experience across telecommunications, defense, and manufacturing domains  
+and independent full-stack projects, following an earlier career in industrial supply-chain planning.  
 
-I specialized in creating scalable backend and frontend solutions & DevOps.
+Proven expertise in designing enterprise-grade, cloud-native microservices architectures, automated testing platforms, and full-stack web solutions 
+using Java EE, Spring Boot, Node.js, TypeScript, and React.
 
-With a solid experience & educational foundation, I can effectively merge 
-technical capabilities with business strategies.
+Recently designed and built QuantumShop, a cloud-nativee-commerce platform: Docker, Kubernetes deployment, Java 21/Spring-Boot microservices behind 
+an API gateway with JWT role-based (RBAC) security, Eureka service discovery and RabbitMQ messaging, a React +TypeScript storefront, CI and automated 
+end-to-end tests.
 
-##  Tech Stack
-- Java / Spring Boot
-- DevOps / Docker / Kubernates /Microservices
-- React / Node.js
-- Pyhton / PHP
-- MongoDB, PostgreSQL, Mysql
+Combines rigorous analytical problem-solving with modern DevOps practices to deliver robust, scalable, and business-critical software systems.
 
-##  Projects
-- level1-nginx-lab → link
-- dashboard project → link
-
+With a multidisciplinary analytical background combining METU MSc in Information Systems [with Computer Engineering fundamentals] and a B.Sc. in Physics 
+and a PhD in Business Administration, Looking for a [backend/full-stack/DevOps] role on a [Java-Spring/Node.js] team.
+_______________________________________
+Technology Stack
+O/S:  Linux
+Languages: Java/Jakarta, JavaScript, TypeScript, Phyton, PHP, C, Fortran, Prolog, Matlab, SPSS, Weka
+Backend: Java 21, Spring Boot, Maven, Spring Cloud (Gateway, Eureka), Spring Security, Spring DataJPA / Hibernate, REST APIs, Node.js, JWT, LDAP
+Frontend: React, TypeScript, Node, Vite, Ant Design, HTML, Tailwind CSS 
+API/Messasing:  RESTful APIs, OpenAPI / Swagger , SOAP/ JAX-RS/ JAX-WS/RPC/JMS  |  Database: PostgreSQL, Mongo, MySQL, SQL
+Spring Cloud : Gateway, Eureka, Spring Cloud Gateway 
+Monitoring: Prometheus, Grafana,  OpenTelemetry  | Caching: Redis |  Messaging: RabbitMQ | Real-Time Updates: WebSocket | Security: Spring Security, JWT | 
+DevOps/Deployment: Linux, Docker, Kubernetes, Helm, Terraform, Prometheus, Grafana, Spring Boot Actuator, Micrometer , OpenTelemetry, Nginx, 
+CI/CD (Git, GitHub Actions), Maven, npm workspaces, Deployments, Services, ConfigMaps, Secrets, Health probes
+Architecture and protocols: Microservices, API Gateway, Service Discovery, Work flow engines and State Machines, SNMP, ICMP, SSH automation, FTP/SFTP
+CI/CD: GitHub Actions    | Test: JUnit 5 / Mockito / end-to-end smoke tests 
+IDE:  IntelliJ IDEA, VS Code, Eclipse, Netbeans
+________________________________________
 ## Education
-- BSc-METU Physics/honour, 
+- BSc-METU Physics + METU Industrial Engineering Minor 
 - MSc-METU Information Systems, 
 - Certificate-METU Computer Engineering, 
-- Minor-METU Industrial Engineering, 
 - MBA and PhD in Finance
-
-##  Contact
-Email: cengiz_tansel@yahoo.com.tr
-       cengizertokatli@gmail.com
-https://cengiztansel.github.io/
-https://cengiztansel-github-io.vercel.app
