@@ -1,19 +1,17 @@
 
 # Cengiz Tansel Ertokatlı
-
 **Software Engineer | Java · Spring Boot · Kubernetes · AI Services**
-
+______________________________________________________________________________________________________________________________________________________
 Türkiye | [cengizertokatli@gmail.com](mailto:cengizertokatli@gmail.com)
-
 [GitHub](https://github.com/cengiztansel) · 
 [Website](https://cengiztansel.github.io) · 
 [LinkedIn](https://www.linkedin.com/in/tansel-ertokatlı/) · 
 [Download CV (PDF)](https://cengiztansel.github.io/documents/Cengiz-Tansel-Ertokatli-CV.pdf)
-
+______________________________________________________________________________________________________________________________________________________
 ## Professional Summary
 Software Engineer specialized in cloud-native applications, microservices architecture, and AI-powered solutions. Experienced in designing and developing Java/Spring Boot and Python/FastAPI services, building Retrieval-Augmented Generation (RAG) systems, LLM-integrated applications, and distributed platforms deployed on Kubernetes. Industry experience spans telecommunications, defense, manufacturing, and supply chain, complemented by independent software projects.
 Combines hands-on software engineering expertise with a strong background in supply chain planning, inventory optimization, and business operations, bringing both technical and domain knowledge to enterprise, logistics, ERP, and e-commerce solutions.
-
+______________________________________________________________________________________________________________________________________________________
 ## Technical Skills
 | Area | Technologies |
 | --- | --- |
@@ -25,7 +23,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 | **Messaging & Data** | RabbitMQ, Kafka, WebSocket, PostgreSQL, MySQL, MongoDB, Redis, pgvector |
 | **Architecture** | Microservices, API gateway, service discovery, state-machine workflow engines, SNMP, ICMP, SSH, FTP/SFTP |
 | **Testing & Tools** | JUnit 5, Mockito, end-to-end smoke tests, Git, IntelliJ IDEA, VS Code |
-
+______________________________________________________________________________________________________________________________________________________
 ## Professional Experience
 ### Software Specialist — Jan 2025 – Jun 2025
 **Beyes Bilgi Teknolojileri A.Ş. (contractor for Türk Telekom AŞ), Ankara**
@@ -38,14 +36,14 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Integrated enterprise authentication and file-transfer capabilities through LDAP, FTP, and SFTP services to support secure operational workflows.
 - Containerized frontend and backend services using multi-stage Docker builds and deployed workloads on Kubernetes environments.
 - Established CI/CD foundations for automated testing, build validation, and artifact publishing while enforcing code quality standards through ESLint, Prettier, and Husky.
-
+______________________________________________________________________________________________________________________________________________________
 ### Career Break (Family Caregiving) & Independent Software Development — Sep 2012 – Dec 2024
 **Self-directed**
 *Java, Spring Boot, Python, FastAPI, React, TypeScript, PostgreSQL, Docker, Kubernetes*
 - My sister suffered a brain hemorrhage, underwent brain surgery and was left paralyzed afterwards. Because she needed long-term care and I am her only relative, I took on her full-time care and had to leave my job.
 - During this time I avoided standing still: I learned new technologies and built personal projects (see Personal Projects below).
 - I am now looking to return to regular, full-time employment.
-
+______________________________________________________________________________________________________________________________________________________
 ### Software (Information Systems) Engineer | Full-Time — Jun 2008 – Sep 2012
 **Havelsan Teknoloji Radar A.Ş. (HTR) | Ankara–Defense Industry**
 *Java SE/EE, C, Linux, Multithreading, Concurrent Programming, Socket Programming, JMS, JAX-RS, JAX-WS, Service-Oriented Architecture (SOA), UML, PostgreSQL, MySQL, Software Design, System Integration, Real-Time Data Processing, Technical Documentation, SDLC*
@@ -58,7 +56,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Collaborated with systems engineers, test engineers, and multidisciplinary project teams to ensure software compliance with defense industry quality, reliability, and performance requirements.
 - Performed performance tuning, debugging, and root-cause analysis activities for complex distributed systems operating in demanding engineering environments.
 - Supported verification and validation activities by developing test utilities, automation tools, and reporting solutions used throughout project acceptance processes.
-
+______________________________________________________________________________________________________________________________________________________
 ### Supply Chain Planning Engineer | Full-Time — Nov 1997 – Mar 2008
 **İzocam Ticaret ve Sanayii A.Ş. HQ (Koç Holding), Manufacturing | Dilovası | Kocaeli**
 *Manufacturing, Supply Chain Planning, MRP, MPS, Inventory Optimization, ERP Systems, Forecasting, Operations Analytics*
@@ -71,7 +69,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Conducted financial and operational analysis to support strategic planning and decision-making related to production, inventory, and supply chain performance.
 - Utilized ERP and analytical tools including IFS ERP, IZOBIS ERP, Excel/VBA, SQL, LINDO, and Arena Simulation to support planning, optimization, reporting, and business process improvement initiatives.
 - Completed an MBA, an Information Technologies Certificate Program at Middle East Technical University (METU), and an M.Sc. in Information Systems while working full-time, ultimately transitioning into a software engineering career in 2008.
-
+______________________________________________________________________________________________________________________________________________________
 ## Personal Projects
 ### QuantumShop – Cloud-Native E-Commerce Platform with AI Shopping Assistant — 2026
 [github.com/cengiztansel/quantumshop] (https://github.com/cengiztansel/quantumshop) · 
@@ -85,7 +83,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Built the AI shopping assistant (Python, FastAPI): a hosted LLM (NVIDIA NIM, OpenAI-compatible API) with read-only tool calling against the product service for live prices and stock, plus semantic search (RAG) on PostgreSQL pgvector with incremental hash-based indexing.
 - Created an evaluation harness running the real model against the real catalog and raised answer accuracy from 54% to 95% on a 42-run evaluation set.
 - Added Redis-backed chat history, per-user rate limiting, response caching, typed error mapping and 135 unit tests; deployed on Kubernetes (ConfigMaps, Secrets, probes, resource limits) and documented diagnosed operational issues in the README.
-
+______________________________________________________________________________________________________________________________________________________
 ### Enterprise Knowledge Assistant (RAG)
 *Python, FastAPI, OpenAI API, LangChain, PostgreSQL, pgvector, PyMuPDF, Docker, Pytest*
 - Built an enterprise Retrieval-Augmented Generation (RAG) assistant that answers questions using internal company documentation.
@@ -93,7 +91,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Generated source-grounded responses with document references to improve answer traceability and reduce hallucination risk.
 - Evaluated retrieval quality using representative test queries and iteratively refined chunking and retrieval strategies.
 - Developed scalable APIs for knowledge retrieval and conversational AI interactions.
-
+______________________________________________________________________________________________________________________________________________________
 ### Intelligent Document Processing System
 *Python, FastAPI, PyMuPDF, Pydantic, PostgreSQL, Docker, GitHub Actions, Pytest*
 - Developed an AI-powered document processing platform that extracts structured data from institutional documents.
@@ -101,7 +99,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Implemented validation pipelines for mandatory fields, totals, dates, and business rules to improve extracted data quality before persistence.
 - Designed REST APIs for document ingestion, processing, and result retrieval.
 - Containerized the application with Docker and implemented automated testing and CI/CD workflows using GitHub Actions.
-
+______________________________________________________________________________________________________________________________________________________
 ### Customer Churn Prediction Platform
 *Python, Scikit-learn, Pandas, PostgreSQL, Flask, Docker, Pytest*
 - Developed a machine learning solution to identify customers at risk of subscription cancellation.
@@ -109,7 +107,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Trained and evaluated classification models using historical customer activity data.
 - Exposed prediction services through REST APIs for integration with CRM platforms.
 - Implemented model evaluation dashboards and automated testing workflows.
-
+______________________________________________________________________________________________________________________________________________________
 ### Machine Learning Recommendation Engine
 *Python, Pandas, NumPy, Scikit-learn, PostgreSQL, FastAPI, Docker, Matplotlib, Pytest*
 - Designed and implemented a recommendation engine for personalized product discovery in an e-commerce platform.
@@ -117,7 +115,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Performed data preprocessing, feature engineering, model training, and evaluation using Scikit-learn.
 - Developed APIs for serving recommendations and integrating recommendation workflows into backend services.
 - Explored and evaluated multiple recommendation approaches to improve recommendation relevance.
-
+______________________________________________________________________________________________________________________________________________________
 ### Inventory & Supply Chain Management Platform
 *Java, Spring Boot, REST APIs, PostgreSQL, Hibernate, Docker, JWT*
 - Developed an inventory and supply chain management platform to support stock control, warehouse operations, procurement workflows, supplier management, and demand-based replenishment planning.
@@ -126,7 +124,7 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Built real-time inventory reporting and analytics dashboards to support operational decision-making.
 - Developed secure REST APIs for inventory, supplier, procurement, and warehouse management processes.
 - Optimized database queries and business workflows to support high-volume inventory transactions and reporting operations.
-
+______________________________________________________________________________________________________________________________________________________
 ### CRM Business Operations Platform
 *Java, Spring MVC, REST APIs, PostgreSQL, Hibernate, Bootstrap, jQuery*
 - Developed a Customer Relationship Management (CRM) platform to centralize customer management, sales operations, project tracking, invoicing, and business reporting.
@@ -135,13 +133,14 @@ Combines hands-on software engineering expertise with a strong background in sup
 - Developed task and project management modules to support team collaboration, activity tracking, and operational planning.
 - Designed invoice generation and payment tracking functionalities to streamline billing and financial operations.
 - Created business analytics dashboards and KPI reporting capabilities to provide insights into sales performance, customer activity, and operational efficiency.
-
+______________________________________________________________________________________________________________________________________________________
 ## Education
 - PhD, Business Management – Gebze Institute of Technology (GYTE) (3.64/4.00) — 2007 – 2013
 - MSc, Information Systems – Middle East Technical University (METU) (3.20/4.00) — 2001 – 2004
 - MBA – Gebze Institute of Technology (GYTE) (3.14/4.00) — 1999 – 2002
 - Certificate, IT and Programming – METU Computer Engineering — 2000 – 2001
 - BSc, Physics (minor in Industrial Engineering) – METU
-
+______________________________________________________________________________________________________________________________________________________
 ## Languages
 - Turkish (native) | English (professional working proficiency)
+______________________________________________________________________________________________________________________________________________________
